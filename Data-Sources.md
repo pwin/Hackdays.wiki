@@ -15,3 +15,20 @@ Scottish Neighbourhood Statistics data - Linked Data format with SPARQL endpoint
 Scottish Government utilities consumption data (daily and half-hourly data) in Linked Data format with SPARQL endpoint
 [http://cofog01.data.scotland.gov.uk](http://cofog01.data.scotland.gov.uk).  See [http://www.scotland.gov.uk/Topics/Government/sustainabilityperformance/Data](http://www.scotland.gov.uk/Topics/Government/sustainabilityperformance/Data) for examples of visualisations of this data.
 
+NOMIS Official UK labour market statistics - XML and JSON data with an API
+[http://www.nomisweb.co.uk/api/v01/help](http://www.nomisweb.co.uk/api/v01/help)
+
+SEPA Surface Waters data - Linked Data format with a SPARQL endpoint
+[http://data.sepa.org.uk/](http://data.sepa.org.uk/)
+
+Environment Agency (E&W) Bathing waters data - Linked Data format with SPARQL endpoint
+[http://environment.data.gov.uk/bwq/](http://environment.data.gov.uk/bwq/)
+
+British National Bibliography - Linked Data format with SPARQL endpoint
+[http://bnb.data.bl.uk/](http://bnb.data.bl.uk/)
+
+Edina Unlock service - a REST API that finds locations in free text [you need to set up an account to use this service]
+[http://edina.ac.uk/unlock/texts/](http://edina.ac.uk/unlock/texts/)
+
+
+
