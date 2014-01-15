@@ -8,4 +8,6 @@
 
 [Cloudflare CDN](http://cdnjs.com/)
 
+[jsdelivr CDN](http://www.jsdelivr.com/)
+
 [XSLForms - an XForms library](http://www.agencexml.com/xsltforms)
