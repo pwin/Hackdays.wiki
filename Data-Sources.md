@@ -2,10 +2,10 @@
 
 ***
 
-List of Scottish Government spreadsheets in Exhibit JSON format
+Scottish Government spreadsheets in Exhibit JSON format
 [http://labs.data.scotland.gov.uk/scraping/SG/current_spreadsheets.json](http://labs.data.scotland.gov.uk/scraping/SG/current_spreadsheets.json) 
 
-List of Scottish Government PDF documentsin Exhibit JSON format
+Scottish Government PDF documentsin Exhibit JSON format
 [http://labs.data.scotland.gov.uk/scraping/SG_PDF/current_PDF.json](http://labs.data.scotland.gov.uk/scraping/SG_PDF/current_PDF.json) 
 
 Scottish Neighbourhood Statistics data in XML format with a REST API
@@ -41,8 +41,14 @@ OpenStreetMap
 International Aid Transparency Data
 [http://www.iatiregistry.org/](http://www.iatiregistry.org/)
 
+Glasgow Open Data Catalogue
+[http://data.glasgow.gov.uk/](http://data.glasgow.gov.uk/)
 
+Edinburgh Open Data
+[http://www.edinburgh.gov.uk/directory/123/open_data_sets](http://www.edinburgh.gov.uk/directory/123/open_data_sets)
 
+Aberdeen Open Data
+[http://www.aberdeencity.gov.uk/open_data/open_data_home.asp](http://www.aberdeencity.gov.uk/open_data/open_data_home.asp)
 
 If you can't find something suitable in the above list then other places to go include [http://www.data.gov.uk](http://www.data.gov.uk) and [https://index.okfn.org/](https://index.okfn.org/)
 ***
