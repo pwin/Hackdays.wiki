@@ -62,3 +62,5 @@ If you can't find something suitable in the above list then other places to go i
 
 [https://www.cambridgesemantics.com/en_GB/semantic-university/learn-sparql](https://www.cambridgesemantics.com/en_GB/semantic-university/learn-sparql)
 
+Flint SPARQL Editor
+[http://www.semantechs.co.uk/FlintSparqlEditor/sparql-editor.html](http://www.semantechs.co.uk/FlintSparqlEditor/sparql-editor.html)
