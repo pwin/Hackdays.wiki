@@ -32,6 +32,13 @@ British National Bibliography - Linked Data format with SPARQL endpoint
 Edina Unlock service - a REST API that finds locations in free text [you need to set up an account to use this service]
 [http://edina.ac.uk/unlock/texts/](http://edina.ac.uk/unlock/texts/)
 
+Ordnance Survey Maps and Linked Data
+[http://data.ordnancesurvey.co.uk/](http://data.ordnancesurvey.co.uk/)
+
+OpenStreetMap
+[http://www.openstreetmap.org](http://www.openstreetmap.org)
+
+
 ***
 ###Introduction to SPARQL
 
