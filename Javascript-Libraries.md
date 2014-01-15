@@ -2,3 +2,8 @@
 
 ***
 
+[Wikipedia List of Javascript Libraries](http://en.wikipedia.org/wiki/List_of_JavaScript_libraries)
+
+[http://javascriptlibraries.com/](http://javascriptlibraries.com/)
+
+[Cloudflare CDN](http://cdnjs.com/)
