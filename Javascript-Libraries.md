@@ -7,3 +7,5 @@
 [http://javascriptlibraries.com/](http://javascriptlibraries.com/)
 
 [Cloudflare CDN](http://cdnjs.com/)
+
+[XSLForms - an XForms library](http://www.agencexml.com/xsltforms)
