@@ -4,3 +4,11 @@ This provides a collection of resources and guides for hackdays where the aim is
 
 There is a page of [data sources](https://github.com/pwin/Hackdays/wiki/Data%20Sources) and a page of [Javascript Libraries](https://github.com/pwin/Hackdays/wiki/Javascript%20Libraries) to help you.
 
+Start off with the [Green Slopes](https://github.com/pwin/Hackdays/tree/master/GreenSlopes).  The exercise here is to make up an HTML web page that uses the MIT Simile Exhibit javascript library to make a simple faceted browser of a dataset that it on the [Scottish Government Labs](http://labs.data.scotland.gov.uk) website.  The Exhibit library has 2 versions (2 and 3) and examples are given for both.
+
+Then progress to [Blue Slopes](https://github.com/pwin/Hackdays/tree/master/BlueSlopes) which has excercises based on the Green Slope work to use Exhibit as a faceted browser for RSS feeds.  This also includes ways of filtering and organising RSS feed data based on terminology that you develop and also shows how to display a timeline.
+
+If you get on ok with them you can either continue doing more with what you learned on these exercises or else move on to the [Red Slopes](https://github.com/pwin/Hackdays/tree/master/RedSlopes) and [Black Slopes]()
+
+
+
