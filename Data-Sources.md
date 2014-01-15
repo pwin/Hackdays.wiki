@@ -50,6 +50,10 @@ Edinburgh Open Data
 Aberdeen Open Data
 [http://www.aberdeencity.gov.uk/open_data/open_data_home.asp](http://www.aberdeencity.gov.uk/open_data/open_data_home.asp)
 
+DBPedia
+[http://dbpedia.org/sparql](http://dbpedia.org/sparql)
+
+
 If you can't find something suitable in the above list then other places to go include [http://www.data.gov.uk](http://www.data.gov.uk) and [https://index.okfn.org/](https://index.okfn.org/)
 ***
 ###Introduction to SPARQL
