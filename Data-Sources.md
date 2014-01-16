@@ -53,6 +53,9 @@ Aberdeen Open Data
 DBPedia
 [http://dbpedia.org/sparql](http://dbpedia.org/sparql)
 
+RCAHMS Vocabularies
+[http://heritagedata.org/test/getAllSchemes.php](http://heritagedata.org/test/getAllSchemes.php)
+
 
 If you can't find something suitable in the above list then other places to go include [http://www.data.gov.uk](http://www.data.gov.uk) and [https://index.okfn.org/](https://index.okfn.org/)
 ***
