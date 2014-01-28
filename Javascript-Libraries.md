@@ -1,4 +1,4 @@
-###Here are some Javascript Libraries
+###Here are some pointers to Javascript Libraries
 
 ***
 
